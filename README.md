@@ -1,9 +1,8 @@
-- 👋 Hi, I’m @Brody-Winz
-- ⚒️ Skills: Golfing and video games
-- 🌱 Learning: Unity, CSharp
-- 🛒Fav Grocery store: Publix
-- 📫 How to reach me: Brodymwinston@gmail.com
-- ⚡ Fun fact: I am a High School Student looking to go into nuerology🧠
+-  Hi, I’m Brody Winston
+-  Skills: Python, JavaScript, HTML, CSS, MATLAB, SQL, Microsoft Excel, Aspen Plus 
+-  Learning: Unity, CSharp
+-  Hobbies: Golf and Jane Street Puzzles
+-  How to reach me: Bwinston8@gatech.edu
 
 <h2>Languages</h2>
 <p><img src="https://i.pinimg.com/originals/67/ed/2a/67ed2ac947b9dfcf283521309a304050.png" alt="java" width = "50" height= "50"> 
@@ -14,9 +13,7 @@
 <h2>Certificates</h2>
 <img src="https://images.credly.com/size/340x340/images/267a8b92-df48-41f1-9473-a0dae752310e/ITS-Badges_Software-Development_1200px.png" alt="IT Certificate" width="100" height="100">
 
-<h2>Projects</h2>
-<p>-https://github.com/Brody-Winz/BlackJack</p>
--https://github.com/Brody-Winz/BattleShip
+
 
 # Stats
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Brody-WInz&theme=dark&show_icons=true&hide_border=true&count_private=true)<br/>
