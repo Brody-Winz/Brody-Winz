@@ -30,8 +30,9 @@ I'm a sophomore interested in the intersection of **energy markets, quantitative
 
 ### Experience & Campus Involvement
 
+* **Undergraduate Researcher — Scott Research Group (Georgia Tech):** Building constrained optimization models in **Python (Pyomo)** to generate structured datasets supporting large-scale global and stochastic optimization research under Dr. Joseph K. Scott.
 * **Undergraduate Teaching Assistant — CS 1371 (Georgia Tech):** Assisting students with introductory engineering computing in MATLAB, grading assignments, and reinforcing algorithmic problem-solving.
-* **Coursework:** Material & Energy Balances (CHBE 2100), Probability (ISyE 2027), 
+* **Coursework:** Material & Energy Balances (CHBE 2100), Probability (ISyE 2027), Mathmatical Proofs (MATH 2106), ChBE Thermodynamics (CHBE 2140), ChBE Fluid Mech (CHBE 3205)
 
 ---
 
