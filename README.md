@@ -8,7 +8,7 @@ I'm a sophomore interested in the intersection of **energy markets, quantitative
 
 ### Featured Projects
 
-* **[Refinery Crack Spread & Yield Optimization Model](https://github.com/YOUR-USERNAME/YOUR-REPO)**  
+* **[Refinery Crack Spread & Yield Optimization Model](https://github.com/Brody-Winz/refinery-crack-spread)**  
   An end-to-end quantitative modeling and backtesting pipeline in **Python (pandas, SciPy)** and **SQLite** analyzing 3-2-1 crack spreads (`CL=F`, `RB=F`, `HO=F`) and optimizing daily refinery crude/mode selection via linear programming.
   * Implemented Z-score mean-reversion backtesting with strict look-ahead bias prevention (`.shift(1)`).
   * Upgraded risk controls with volatility sizing, hysteresis, a seasonal Feb–Apr short filter, and ±3σ stop-losses—improving annualized Sharpe from `0.15` to `0.59` (`$73.02/bbl` cumulative net P&L across 119 trades) and reducing max drawdown from `-51.20%` to `-25.40%`.
