@@ -13,7 +13,7 @@ I'm a sophomore interested in the intersection of **energy markets, quantitative
   * Implemented Z-score mean-reversion backtesting with strict look-ahead bias prevention (`.shift(1)`).
   * Upgraded risk controls with volatility sizing, hysteresis, a seasonal Feb–Apr short filter, and ±3σ stop-losses—improving annualized Sharpe from `0.15` to `0.59` (`$73.02/bbl` cumulative net P&L across 119 trades) and reducing max drawdown from `-51.20%` to `-25.40%`.
 
-* **[Heat Exchanger Program](https://github.com/YOUR-USERNAME/YOUR-REPO)**  
+* **[Heat Exchanger Program](https://github.com/Brody-Winz/shell-tube-hx-optimizer)**  
   *(Replace with a 1-2 line summary of the language, exchanger type, and calculations—e.g., LMTD / ε-NTU sizing, pressure drop, or temperature profiles.)*
 
 ---
