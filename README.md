@@ -13,8 +13,10 @@ I'm a sophomore interested in the intersection of **energy markets, quantitative
   * Implemented Z-score mean-reversion backtesting with strict look-ahead bias prevention (`.shift(1)`).
   * Upgraded risk controls with volatility sizing, hysteresis, a seasonal Feb–Apr short filter, and ±3σ stop-losses—improving annualized Sharpe from `0.15` to `0.59` (`$73.02/bbl` cumulative net P&L across 119 trades) and reducing max drawdown from `-51.20%` to `-25.40%`.
 
-* **[Heat Exchanger Program](https://github.com/Brody-Winz/shell-tube-hx-optimizer)**  
-  *(Replace with a 1-2 line summary of the language, exchanger type, and calculations—e.g., LMTD / ε-NTU sizing, pressure drop, or temperature profiles.)*
+* **[Shell-and-Tube Heat Exchanger Cost Optimizer](https://github.com/Brody-Winz/shell-tube-hx-optimizer)**  
+  A nonlinear engineering optimization model in **MATLAB (`fmincon`, SQP)** that minimizes total annualized capital and pumping cost for a counter-current **420 kW** water-to-water heat exchanger across four coupled design variables (`L`, `D_s`, `N_t`, `D_o`).
+  * Coupled tube-side Dittus-Boelter, shell-side Kern, and Darcy-Weisbach/Blasius correlations under duty, **50 kPa** pressure-drop, **10 °C** minimum approach, and triangular-pitch bundle-clearance constraints.
+  * Reduced total annualized cost from `$2,106.88/yr` to `$468.84/yr` (`77.7%` lower than the unoptimized baseline) with `4.83 m²` area, `1,585 W/(m²·K)` overall `U`, and `13.7 kPa` pressure drop—paired with a 20-point electricity-price sensitivity sweep (`$0.05–$0.30/kWh`).
 
 ---
 
