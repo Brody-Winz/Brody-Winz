@@ -1,18 +1,42 @@
--  Hi, I’m Brody Winston
--  Skills: Python, JavaScript, HTML, CSS, MATLAB, SQL, Microsoft Excel, Aspen Plus 
--  Learning: Unity, CSharp
--  Hobbies: Golf and Jane Street Puzzles
--  How to reach me: Bwinston8@gatech.edu
+# Hi, I'm Brodric Winston
 
-<h2>Languages</h2>
-<p><img src="https://i.pinimg.com/originals/67/ed/2a/67ed2ac947b9dfcf283521309a304050.png" alt="java" width = "50" height= "50"> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JavaScript" width = "50" height= "50">
-<img src="https://static-00.iconduck.com/assets.00/logo-python-icon-2025x2048-b9y5g0s5.png" alt="Python" width = "50" height= "50">
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/61/Karel.png" alt="Karel" width = "50" height= "50">
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" alt="Python" width = "50" height= "50"></p>
-<h2>Certificates</h2>
-<img src="https://images.credly.com/size/340x340/images/267a8b92-df48-41f1-9473-a0dae752310e/ITS-Badges_Software-Development_1200px.png" alt="IT Certificate" width="100" height="100">
+**Chemical & Biomolecular Engineering @ Georgia Tech** | Minor in Mathematics | Undergraduate TA (CS 1371)
 
+I'm a sophomore interested in the intersection of **energy markets, quantitative modeling, and process engineering**. I build data-driven tools in Python, SQL, and MATLAB to analyze commodity spreads, optimize physical systems, and automate engineering calculations.
+
+---
+
+### Featured Projects
+
+* **[Refinery Crack Spread & Yield Optimization Model](https://github.com/YOUR-USERNAME/YOUR-REPO)**  
+  An end-to-end quantitative modeling and backtesting pipeline in **Python (pandas, SciPy)** and **SQLite** analyzing 3-2-1 crack spreads (`CL=F`, `RB=F`, `HO=F`) and optimizing daily refinery crude/mode selection via linear programming.
+  * Implemented Z-score mean-reversion backtesting with strict look-ahead bias prevention (`.shift(1)`).
+  * Upgraded risk controls with volatility sizing, hysteresis, a seasonal Feb–Apr short filter, and ±3σ stop-losses—improving annualized Sharpe from `0.15` to `0.59` (`$73.02/bbl` cumulative net P&L across 119 trades) and reducing max drawdown from `-51.20%` to `-25.40%`.
+
+* **[Heat Exchanger Program](https://github.com/YOUR-USERNAME/YOUR-REPO)**  
+  *(Replace with a 1-2 line summary of the language, exchanger type, and calculations—e.g., LMTD / ε-NTU sizing, pressure drop, or temperature profiles.)*
+
+---
+
+### Technical Stack
+
+* **Languages:** Python, MATLAB, SQL (SQLite)
+* **Libraries & Tools:** pandas, NumPy, SciPy, Matplotlib, Git/GitHub, Google Colab, VS Code, Gradescope
+* **Focus Areas:** Linear Programming, Time-Series Backtesting, Statistical Analysis, Material & Energy Balances, Heat Transfer
+
+---
+
+### Experience & Campus Involvement
+
+* **Undergraduate Teaching Assistant — CS 1371 (Georgia Tech):** Assisting students with introductory engineering computing in MATLAB, grading assignments, and reinforcing algorithmic problem-solving.
+* **Coursework:** Material & Energy Balances (CHBE 2100), Probability (ISyE 2027), 
+
+---
+
+### Let's Connect
+
+* **LinkedIn:** [linkedin.com/in/brody-winston](https://linkedin.com/in/brody-winston)
+* **Email:** Bwinston8@gatech.edu
 <!---
 Brody-Winz/Brody-Winz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
